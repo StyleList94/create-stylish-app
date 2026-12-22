@@ -75,7 +75,7 @@ Templates live in a separate repo (`StyleList94/stylish-app-kit`) and are fetche
 
 ## Key Constants
 
-- `TEMPLATE_VERSION` — pinned git tag for template downloads (currently `v3.0.0-cosmopolitan`)
+- `TEMPLATE_VERSION` — pinned git tag for template downloads (currently `v4.0.0-daiquiri`)
 - `TARBALL_URL` — constructed from `TEMPLATE_VERSION`, points to GitHub codeload
 - `TEMPLATE_MAP` — CLI template name → repo directory mapping
 
