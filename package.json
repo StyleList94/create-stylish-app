@@ -21,7 +21,7 @@
     "commander": "^14.0.1",
     "cross-spawn": "^7.1.2",
     "ora": "^9.0.0",
-    "tar": "^7.5.24"
+    "tar": "^8.1.12"
   },
   "files": [
     "index.js"
