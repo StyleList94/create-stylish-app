@@ -41,7 +41,7 @@ const TEMPLATE_MAP = {
   ui: 'ui-kit',
 };
 
-const TEMPLATE_VERSION = 'v3.0.0-cosmopolitan';
+const TEMPLATE_VERSION = 'v4.0.0-daiquiri';
 const TARBALL_URL = `https://codeload.github.com/StyleList94/stylish-app-kit/tar.gz/${TEMPLATE_VERSION}`;
 
 function isValidTemplate(template) {
